@@ -1,0 +1,13 @@
+{
+    "name": "ecommerce/cart-services",
+    "description": "Cart Services laravel  lumen for E-commerce Application",
+    "type": "project",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "CartService\\": "src/"
+        }
+    }
+    
+}
