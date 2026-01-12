@@ -1,14 +1,12 @@
-FROM python:3.11-slim
+FROM node:18-alpine
 
 WORKDIR /app
 
-COPY requirments.txt requirments.txt
-RUN pip install --no-cache-dir -r requirments.txt
+COPY package.json .
+RUN npm install
 
-#copy semua file ke dalam container
 COPY . .
-
 
 EXPOSE 4000
 
-CMD ["python", "app.py"]
+CMD ["npm", "start"]
